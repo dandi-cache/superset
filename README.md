@@ -72,24 +72,24 @@ How large each cache is and how fresh, read from its published branches each tim
 <!-- status:start -->
 | Cache | Entries | Compressed size | Largest file on `derivatives` (of 100 MiB) | Last updated (UTC) | Source data as of (UTC) |
 | --- | ---: | ---: | ---: | --- | --- |
-| [content-id-to-dandiset-paths](https://github.com/dandi-cache/content-id-to-dandiset-paths) | 749,454 | 30.6 MB | 80.0 MB (76%) | 2026-11-27 08:04 | — |
-| [content-id-to-nwb-file](https://github.com/dandi-cache/content-id-to-nwb-file) | 293,690 | 11.7 MB | 80.0 MB (76%) | 2026-11-27 09:38 | content-id-to-usage-dandiset-path: 2026-11-27 09:03 |
-| [content-id-to-usage-dandiset-path](https://github.com/dandi-cache/content-id-to-usage-dandiset-path) | 784,093 | 31.0 MB | 80.0 MB (76%) | 2026-11-27 09:03 | content-id-to-dandiset-paths: 2026-11-27 08:04 |
-| [content-id-to-valid-nwb-file](https://github.com/dandi-cache/content-id-to-valid-nwb-file) | 658,392 | 24.3 MB | 80.0 MB (76%) | 2026-11-27 11:25 | content-id-to-nwb-file: 2026-11-27 09:38 |
-| [dandiset-id-to-number-of-assets](https://github.com/dandi-cache/dandiset-id-to-number-of-assets) | 2,313 | 7.0 KB | 80.0 MB (76%) | 2026-11-27 08:29 | — |
-| [dandiset-id-to-title](https://github.com/dandi-cache/dandiset-id-to-title) | 2,313 | 29.9 KB | 80.0 MB (76%) | 2026-11-27 08:14 | — |
-| [dandiset-id-to-total-size](https://github.com/dandi-cache/dandiset-id-to-total-size) | 694 | 6.3 KB | 80.0 MB (76%) | 2026-11-27 10:11 | content-id-to-usage-dandiset-path: 2026-11-27 09:03<br>usage-dandiset-path-to-asset-size: 2026-11-27 09:45 |
-| [qualifying-aind-content-ids](https://github.com/dandi-cache/qualifying-aind-content-ids) | 3,576 | 79.2 KB | 80.0 MB (76%) | 2026-11-27 09:11 | content-id-to-usage-dandiset-path: 2026-11-27 09:03<br>content-id-to-valid-nwb-file: 2026-11-27 00:20<br>qualifying-lfp-content-ids: 2026-11-27 04:55 |
-| [qualifying-lfp-content-ids](https://github.com/dandi-cache/qualifying-lfp-content-ids) | 222,741 | 4.7 MB | 80.0 MB (76%) | 2026-11-27 13:59 | content-id-to-nwb-file: 2026-11-27 09:38<br>content-id-to-valid-nwb-file: 2026-11-27 11:25 |
-| [usage-dandiset-path-to-asset-size](https://github.com/dandi-cache/usage-dandiset-path-to-asset-size) | 744,987 | 18.7 MB | 80.0 MB (76%) | 2026-11-27 09:45 | content-id-to-usage-dandiset-path: 2026-11-27 09:03 |
-| [valid-nwb-file-to-chunk-stats](https://github.com/dandi-cache/valid-nwb-file-to-chunk-stats) | 222,739 | 7.2 MB | 80.0 MB (76%) | 2026-11-27 08:51 | content-id-to-valid-nwb-file: 2026-11-27 00:20 |
-| [valid-nwb-file-to-cophenetic-index](https://github.com/dandi-cache/valid-nwb-file-to-cophenetic-index) | 222,740 | 5.1 MB | 80.0 MB (76%) | 2026-11-27 14:23 | content-id-to-valid-nwb-file: 2026-11-27 11:25 |
-| [valid-nwb-file-to-number-of-datasets](https://github.com/dandi-cache/valid-nwb-file-to-number-of-datasets) | 222,741 | 5.0 MB | 80.0 MB (76%) | 2026-11-27 09:21 | content-id-to-valid-nwb-file: 2026-11-27 00:20 |
-| [valid-nwb-file-to-number-of-groups](https://github.com/dandi-cache/valid-nwb-file-to-number-of-groups) | 222,741 | 4.9 MB | 80.0 MB (76%) | 2026-11-27 12:45 | content-id-to-valid-nwb-file: 2026-11-27 11:25 |
-| [valid-nwb-file-to-out-degrees](https://github.com/dandi-cache/valid-nwb-file-to-out-degrees) | 222,740 | 6.8 MB | 80.0 MB (76%) | 2026-11-27 11:31 | content-id-to-valid-nwb-file: 2026-11-27 11:25 |
-| [valid-nwb-file-to-sackin-index](https://github.com/dandi-cache/valid-nwb-file-to-sackin-index) | 222,741 | 5.5 MB | 80.0 MB (76%) | 2026-11-27 15:29 | content-id-to-valid-nwb-file: 2026-11-27 11:25 |
+| [content-id-to-dandiset-paths](https://github.com/dandi-cache/content-id-to-dandiset-paths) | 749,511 | 30.6 MB | 80.0 MB (76%) | 2026-11-28 07:32 | — |
+| [content-id-to-nwb-file](https://github.com/dandi-cache/content-id-to-nwb-file) | 293,690 | 11.7 MB | 80.0 MB (76%) | 2026-11-28 08:52 | content-id-to-usage-dandiset-path: 2026-11-28 08:26 |
+| [content-id-to-usage-dandiset-path](https://github.com/dandi-cache/content-id-to-usage-dandiset-path) | 784,149 | 31.0 MB | 80.0 MB (76%) | 2026-11-28 08:26 | content-id-to-dandiset-paths: 2026-11-28 07:32 |
+| [content-id-to-valid-nwb-file](https://github.com/dandi-cache/content-id-to-valid-nwb-file) | 658,372 | 24.3 MB | 80.0 MB (76%) | 2026-11-28 10:53 | content-id-to-nwb-file: 2026-11-28 08:52 |
+| [dandiset-id-to-number-of-assets](https://github.com/dandi-cache/dandiset-id-to-number-of-assets) | 2,315 | 7.0 KB | 80.0 MB (76%) | 2026-11-28 07:46 | — |
+| [dandiset-id-to-title](https://github.com/dandi-cache/dandiset-id-to-title) | 2,315 | 30.0 KB | 80.0 MB (76%) | 2026-11-28 07:38 | — |
+| [dandiset-id-to-total-size](https://github.com/dandi-cache/dandiset-id-to-total-size) | 694 | 6.3 KB | 80.0 MB (76%) | 2026-11-28 09:30 | content-id-to-usage-dandiset-path: 2026-11-28 08:26<br>usage-dandiset-path-to-asset-size: 2026-11-28 08:58 |
+| [qualifying-aind-content-ids](https://github.com/dandi-cache/qualifying-aind-content-ids) | 3,576 | 79.2 KB | 80.0 MB (76%) | 2026-11-28 08:32 | content-id-to-usage-dandiset-path: 2026-11-28 08:26<br>content-id-to-valid-nwb-file: 2026-11-27 23:06<br>qualifying-lfp-content-ids: 2026-11-28 08:00 |
+| [qualifying-lfp-content-ids](https://github.com/dandi-cache/qualifying-lfp-content-ids) | 222,762 | 4.7 MB | 80.0 MB (76%) | 2026-11-28 08:00 | content-id-to-nwb-file: 2026-11-27 21:56<br>content-id-to-valid-nwb-file: 2026-11-27 23:06 |
+| [usage-dandiset-path-to-asset-size](https://github.com/dandi-cache/usage-dandiset-path-to-asset-size) | 745,043 | 18.7 MB | 80.0 MB (76%) | 2026-11-28 08:58 | content-id-to-usage-dandiset-path: 2026-11-28 08:26 |
+| [valid-nwb-file-to-chunk-stats](https://github.com/dandi-cache/valid-nwb-file-to-chunk-stats) | 222,760 | 7.2 MB | 80.0 MB (76%) | 2026-11-28 10:11 | content-id-to-valid-nwb-file: 2026-11-27 23:06 |
+| [valid-nwb-file-to-cophenetic-index](https://github.com/dandi-cache/valid-nwb-file-to-cophenetic-index) | 222,761 | 5.1 MB | 80.0 MB (76%) | 2026-11-28 04:59 | content-id-to-valid-nwb-file: 2026-11-27 23:06 |
+| [valid-nwb-file-to-number-of-datasets](https://github.com/dandi-cache/valid-nwb-file-to-number-of-datasets) | 222,762 | 5.0 MB | 80.0 MB (76%) | 2026-11-28 10:19 | content-id-to-valid-nwb-file: 2026-11-27 23:06 |
+| [valid-nwb-file-to-number-of-groups](https://github.com/dandi-cache/valid-nwb-file-to-number-of-groups) | 222,762 | 4.9 MB | 80.0 MB (76%) | 2026-11-28 13:15 | content-id-to-valid-nwb-file: 2026-11-28 10:53 |
+| [valid-nwb-file-to-out-degrees](https://github.com/dandi-cache/valid-nwb-file-to-out-degrees) | 222,761 | 6.8 MB | 80.0 MB (76%) | 2026-11-28 12:30 | content-id-to-valid-nwb-file: 2026-11-28 10:53 |
+| [valid-nwb-file-to-sackin-index](https://github.com/dandi-cache/valid-nwb-file-to-sackin-index) | 222,762 | 5.5 MB | 80.0 MB (76%) | 2026-11-28 08:18 | content-id-to-valid-nwb-file: 2026-11-27 23:06 |
 
-Generated 2026-11-27 15:37 UTC.
+Generated 2026-11-28 14:27 UTC.
 <!-- status:end -->
 
 Also of interest: [cache-template](https://github.com/dandi-cache/cache-template), the common template with standardized structure, layout, and mechanisms for a typical DANDI Cache; [dandi-cache-utils](https://github.com/dandi-cache/dandi-cache-utils), the shared library and container base image every cache is built on; and [dandi-cache-action](https://github.com/dandi-cache/dandi-cache-action), the composite actions that build those images and run the updates. None of the three is a data cache, so none is registered as a subdataset.
