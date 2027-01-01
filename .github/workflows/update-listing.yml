@@ -94,7 +94,7 @@ jobs:
       # dealt with, usually by declaring it in `split` in that cache's `cache.toml`.
       - name: Notify on files nearing GitHub's size limit
         if: ${{ !cancelled() && env.MAIL_USERNAME != '' && steps.status.outputs.size-warnings != '' }}
-        uses: dawidd6/action-send-mail@v22
+        uses: dawidd6/action-send-mail@v25
         with:
           server_address: smtp.gmail.com
           server_port: 465
@@ -110,7 +110,7 @@ jobs:
 
       - name: Notify on failure
         if: ${{ failure() && env.MAIL_USERNAME != '' }}
-        uses: dawidd6/action-send-mail@v22
+        uses: dawidd6/action-send-mail@v25
         with:
           server_address: smtp.gmail.com
           server_port: 465
